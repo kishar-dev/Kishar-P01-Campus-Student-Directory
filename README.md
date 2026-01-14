@@ -1,0 +1,2 @@
+# Kishar-P01-Campus-Student-Directory
+Campus Student Directory is a responsive web-based application designed to organize and display student information in a structured and user-friendly manner. The system provides an overview of campus statistics through an interactive dashboard and allows users to view student profiles categorized by departments and faculties. The project focuses on clean UI design, intuitive navigation, and efficient information presentation using modern HTML and CSS techniques.
